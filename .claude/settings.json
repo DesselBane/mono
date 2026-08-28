@@ -1,0 +1,110 @@
+{
+	"$schema": "https://json.schemastore.org/claude-code-settings.json",
+	"hooks": {
+		"PostToolUse": [
+			{
+				"matcher": "Write|Edit",
+				"hooks": [
+					{
+						"type": "command",
+						"command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/prettier.ts\"",
+						"timeout": 30
+					}
+				]
+			}
+		]
+	},
+	"env": {
+		"CLAUDE_CODE_USE_POWERSHELL_TOOL": "1"
+	},
+	"permissions": {
+		"allow": [
+			"mcp__ado-server__parse_ado_remote",
+			"mcp__ado-server__ado_get",
+			"mcp__ado-server__work_items_get",
+			"mcp__ado-server__work_items_query",
+
+			"Bash(npx *)",
+			"PowerShell(npx *)",
+
+			"Bash(dnx dotnet-inspect *)",
+			"PowerShell(dnx dotnet-inspect *)",
+
+			"Bash(dotnet build *)",
+			"PowerShell(dotnet build *)",
+
+			"Bash(dotnet test *)",
+			"PowerShell(dotnet test *)",
+
+			"Bash(pnpm -w typecheck*)",
+			"Bash(pnpm -F * typecheck*)",
+			"PowerShell(pnpm -w typecheck*)",
+			"PowerShell(pnpm -F * typecheck*)",
+
+			"Bash(pnpm -w lint*)",
+			"Bash(pnpm -F * lint*)",
+			"PowerShell(pnpm -w lint*)",
+			"PowerShell(pnpm -F * lint*)",
+
+			"Bash(pnpm -w build*)",
+			"Bash(pnpm -F * build*)",
+			"PowerShell(pnpm -w build*)",
+			"PowerShell(pnpm -F * build*)",
+
+			"Bash(pnpm -w generate*)",
+			"Bash(pnpm -F * generate*)",
+			"PowerShell(pnpm -w generate*)",
+			"PowerShell(pnpm -F * generate*)",
+
+			"Bash(pnpm -w docs:build*)",
+			"Bash(pnpm -F * docs:build*)",
+			"PowerShell(pnpm -w docs:build*)",
+			"PowerShell(pnpm -F * docs:build*)",
+
+			"Bash(pnpm -w verify-all-local*)",
+			"PowerShell(pnpm -w verify-all-local*)",
+
+			"Bash(pnpm -F * tsc-build*)",
+			"PowerShell(pnpm -F * tsc-build*)",
+
+			"Bash(pnpm -F * validate*)",
+			"PowerShell(pnpm -F * validate*)",
+
+			"Bash(pnpm -w * docs:dev*)",
+			"PowerShell(pnpm -w * docs:dev*)",
+
+			"Bash(pnpm -w * docs:build*)",
+			"PowerShell(pnpm -w * docs:build*)",
+
+			"Bash(pnpm -w * docs:preview*)",
+			"PowerShell(pnpm -w * docs:preview*)",
+
+			"Bash(pnpm -w * docs:test*)",
+			"PowerShell(pnpm -w * docs:test*)",
+
+			"Bash(pnpm -w test)",
+			"Bash(pnpm -w test *)",
+			"Bash(pnpm -w test:l*)",
+			"Bash(pnpm -F * test)",
+			"Bash(pnpm -F * test *)",
+			"Bash(pnpm -F * test_*)",
+			"Bash(pnpm -F * test:l*)",
+			"PowerShell(pnpm -w test)",
+			"PowerShell(pnpm -w test *)",
+			"PowerShell(pnpm -w test:l*)",
+			"PowerShell(pnpm -F * test)",
+			"PowerShell(pnpm -F * test *)",
+			"PowerShell(pnpm -F * test_*)",
+			"PowerShell(pnpm -F * test:l*)",
+
+			"Bash(git fetch origin develop2)",
+			"Bash(git ls-tree *)",
+			"Bash(git cat-file *)",
+			"Bash(git log *)",
+			"PowerShell(git fetch origin develop2)",
+			"PowerShell(git ls-tree *)",
+			"PowerShell(git cat-file *)",
+			"PowerShell(git log *)"
+		]
+	}
+}
