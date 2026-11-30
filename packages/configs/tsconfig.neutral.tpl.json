@@ -16,8 +16,8 @@
     // Handled via eslint
     "noUnusedLocals": false,
     "noUnusedParameters": false,
+    "exactOptionalPropertyTypes": true,
     // Breaking Changes but think about it in the future
-    "exactOptionalPropertyTypes": false,
     "noPropertyAccessFromIndexSignature": false,
 
     // Modules

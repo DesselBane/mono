@@ -436,12 +436,19 @@ describe(usePagination, () => {
   ])(
     'should correctly compute first/last Item pageSize: $pageSize, total: $total, page: $page, expectedFirstItem: $expectedFirstItem, expectedLastItem: $expectedLastItem',
     ({ pageSize, page, total, expectedFirstItem, expectedLastItem }) => {
+      const options =
+        total == undefined
+          ? ({
+              initialPage: page,
+            } satisfies UsePaginationOptions)
+          : ({
+              total,
+              initialPage: page,
+            } satisfies UsePaginationOptions)
+
       const { firstItem, lastItem } = usePaginationSetup({
         pageSize,
-        options: {
-          total,
-          initialPage: page,
-        },
+        options,
       })
 
       expect(unref(firstItem)).toBe(expectedFirstItem)

@@ -36,7 +36,7 @@ describe(assertPropertiesNotNil, () => {
 
     {
       title: 'foo = undefined',
-      data: { ...defaultData, foo: undefined },
+      data: { bar: 'bar', quz: 'quz', baz: 'baz' },
       prop: 'foo',
     },
   ])('should throw if $title', ({ data, prop }) => {
