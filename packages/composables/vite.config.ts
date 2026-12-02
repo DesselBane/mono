@@ -13,7 +13,7 @@ export default defineConfig({
       entry: 'src/main.ts',
       formats: ['es'],
     },
-    rollupOptions: {
+    rolldownOptions: {
       external: ['vue'],
     },
   },

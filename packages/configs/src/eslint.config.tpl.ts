@@ -143,9 +143,13 @@ function configureVue(options: SafeOptions): Config {
   }
 
   if (options.useTypeCheckedConfig) {
-    configureVueProject({
-      rootDir: options.packageDir,
-    })
+    configureVueProject(
+      options.packageDir == undefined
+        ? {}
+        : {
+            rootDir: options.packageDir,
+          },
+    )
 
     // @ts-expect-error TODO fix this
     return defineConfigWithVueTs(
@@ -231,9 +235,13 @@ function configureImportPlugin(options: SafeOptions): Config {
     {
       settings: {
         'import-x/resolver-next': [
-          createTypeScriptImportResolver({
-            project: options.packageDir,
-          }),
+          createTypeScriptImportResolver(
+            options.packageDir == undefined
+              ? {}
+              : {
+                  project: options.packageDir,
+                },
+          ),
         ],
       },
     },
