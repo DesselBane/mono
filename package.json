@@ -35,7 +35,7 @@
     "@repo/scripts": "workspace:*",
     "@turbo/gen": "2.11.13",
     "@types/node": "26.6.11",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
     "prettier": "3.10.1",
