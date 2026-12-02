@@ -19,6 +19,7 @@
     "exactOptionalPropertyTypes": true,
     // Breaking Changes but think about it in the future
     "noPropertyAccessFromIndexSignature": false,
+    "stableTypeOrdering": true,
 
     // Modules
     "allowArbitraryExtensions": false,
