@@ -116,7 +116,7 @@
   "devDependencies": {
     "@types/node": "26.6.12",
     "@vue/test-utils": "2.6.0",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "tsdown": "0.23.10",
     "typescript": "6.0.3",
     "vite": "8.4.4",
