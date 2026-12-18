@@ -7,6 +7,7 @@ export type SetKeysNonNil<
   TOriginal extends UnknownRecord,
   TKeys extends keyof TOriginal,
 > = {
+  // eslint-disable-next-line unicorn/no-null -- Also remove null
   [K in TKeys]-?: Exclude<TOriginal[K], null | undefined>
 } & {
   [K in Exclude<keyof TOriginal, TKeys>]: TOriginal[K]
@@ -50,6 +51,7 @@ export function assertNotNil<TValue>(
   data: TValue,
   message = `Data was nil`,
   assertionContext?: AssertionContext,
+  // eslint-disable-next-line unicorn/no-null -- Also remove null
 ): asserts data is Exclude<TValue, null | undefined> {
   if (data == undefined) {
     assertionContext ??= {
@@ -71,6 +73,7 @@ export function assertNil(
   value: unknown,
   message = `Expected data to be null or undefined`,
   context?: AssertionContext,
+  // eslint-disable-next-line unicorn/no-null -- Also check for null
 ): asserts value is null | undefined {
   if (value != undefined) {
     context ??= {

@@ -1,11 +1,13 @@
 import { AssertionError } from './assertion-error'
 
+// eslint-disable-next-line unicorn/no-null -- Also accept null here
 export type Nullable<TValue> = TValue | null | undefined
 
 /**
 Returns true if the value is `null` | `undefined` or a string with only whitespaces
 @param value The value to test
 */
+// eslint-disable-next-line unicorn/no-null -- Also check for null here
 export function isNilOrWhitespace(value: string | null | undefined) {
   return value == undefined || value.trim().length === 0
 }
