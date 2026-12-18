@@ -27,6 +27,7 @@ describe(isNilOrWhitespace, () => {
     },
     {
       // Non-breakable space is still just a space
+      // eslint-disable-next-line unicorn/no-magic-escape-sequences -- Comment already describes it
       input: '\u{A0}',
       expectedResult: true,
     },

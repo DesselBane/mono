@@ -7,6 +7,7 @@ export function assertNotNil<TValue>(
   data: TValue,
   message = `Data was nil`,
   assertionContext?: Record<string, unknown>,
+  // eslint-disable-next-line unicorn/no-null -- Null needs to be removed from the type as well here
 ): asserts data is Exclude<TValue, null | undefined> {
   if (data == undefined) {
     assertionContext ??= {

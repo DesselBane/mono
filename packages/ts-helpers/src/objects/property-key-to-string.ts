@@ -25,7 +25,7 @@ export function propertyKeyToString(
       return key
     }
     case 'number': {
-      return key.toString()
+      return String(key)
     }
     case 'symbol': {
       return key.description ?? symbolDefaultValue

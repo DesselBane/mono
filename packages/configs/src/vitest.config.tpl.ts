@@ -41,9 +41,8 @@ export const defaultOptions = {
 } as const satisfies VitestConfig
 
 export function createVitestConfig({
-  useVue3SnapshotSerializer,
+  useVue3SnapshotSerializer = true,
 }: CreateVitestConfigOptions = {}): VitestConfig {
-  useVue3SnapshotSerializer ??= true
   const config: VitestConfig = { ...defaultOptions }
 
   if (!useVue3SnapshotSerializer) {
