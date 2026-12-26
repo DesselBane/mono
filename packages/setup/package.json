@@ -45,7 +45,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@inquirer/prompts": "10.0.2",
+    "@inquirer/prompts": "10.0.3",
     "zod": "4.6.7"
   },
   "author": "Dessel Bane"
